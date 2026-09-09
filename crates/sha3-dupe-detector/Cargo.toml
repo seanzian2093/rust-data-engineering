@@ -1,0 +1,10 @@
+[package]
+name = "sha3-dupe-detector"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+sha3 = "0.12.0"
+rand = "0.10.2"
+hex = "0.4.3"

@@ -1,0 +1,8 @@
+[package]
+name = "csv-demo"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+csv = "1.4.0"

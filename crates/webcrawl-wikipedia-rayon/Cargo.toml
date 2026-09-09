@@ -1,0 +1,9 @@
+[package]
+name = "webcrawl-wikipedia-rayon"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+wikipedia = "0.5.0"
+rayon = "1.12.0"

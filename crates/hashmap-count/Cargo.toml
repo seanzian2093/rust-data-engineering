@@ -1,0 +1,7 @@
+[package]
+name = "hashmap-count"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]

@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/*", "crates/hashmap-count",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Sean Zhang<seanzhang1111@outlook.com>"]

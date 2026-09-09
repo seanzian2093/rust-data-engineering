@@ -1,0 +1,13 @@
+[package]
+name = "cli-customize-fruit-salad"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+clap = { version = "4.6.6", features = ["derive"] }
+rand = "0.10.2"
+
+[lib]
+name = "fruit_salad_maker"
+path = "src/lib.rs"

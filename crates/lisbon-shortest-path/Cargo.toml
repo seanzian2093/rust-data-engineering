@@ -1,0 +1,9 @@
+[package]
+name = "lisbon-shortest-path"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+petgraph = "0.8.3"
+rand = "0.10.2"

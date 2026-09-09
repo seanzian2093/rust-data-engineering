@@ -1,7 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <module type="EMPTY_MODULE" version="4">
   <component name="NewModuleRootManager">
-    <content url="file://$MODULE_DIR$" />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/crates/binaryheap-fruit/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/btreeset-fruit/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/caesar-cipher-cli/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/caesar-cipher/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cli-customize-fruit-salad/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/cli-salad/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/community-detection/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/decoder-ring/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/dining-philosopher/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/genai-chatbot/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/graph-centrality-ufc/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/graph-visualize/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/hashmap-count/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/hashmap-language/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/hashset-fruit/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/homophonic-cipher/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/linked-list-fruit-salad/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/lisbon-shortest-path/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/multi-thread-dedupe/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/multi-thread-dedupe/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/pagerank/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/print-data-structs/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/sha3-dupe-detector/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/vecdeque-fruit-salad/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/vector-fruit-salad/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/webcrawl-wikipedia-rayon/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/csv-demo/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/genai-chatbot/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/crates/polarsdf/src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/target" />
+    </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>

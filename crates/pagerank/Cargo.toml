@@ -1,0 +1,8 @@
+[package]
+name = "pagerank"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+textwrap = "0.16.2"
